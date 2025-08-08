@@ -1,0 +1,15 @@
+import { Injectable } from '@angular/core';
+ 
+@Injectable({
+  providedIn: 'root'
+})
+export class Greetings {
+  cartValue =0;
+  developerName ='Sunidhi';
+  greetings(){
+    alert('hey and welcome to our store '+this.developerName);
+  }
+  addTocart(){
+    this.cartValue=this.cartValue+1;
+  }
+}
